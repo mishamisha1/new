@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Finance Webhook</string>
+    <string name="webhook_url_hint">Webhook URL (например, https://api.telegram.org/botTOKEN/sendMessage)</string>
+    <string name="chat_id_hint">Chat ID (для Telegram)</string>
+    <string name="secret_token_hint">Secret Token (опционально)</string>
+    <string name="allowed_packages_hint">Package names через запятую (com.bank.app1, com.bank.app2)</string>
+    <string name="enable_sending">Включить отправку</string>
+    <string name="send_raw_text">Отправлять raw text</string>
+    <string name="grant_access">Grant Notification Access</string>
+    <string name="pick_apps">Pick Installed Apps</string>
+    <string name="test_webhook">Test Webhook</string>
+    <string name="view_logs">View Logs</string>
+    <string name="clear_logs">Clear Logs</string>
+    <string name="status_enabled">Статус: ВКЛЮЧЕНО</string>
+    <string name="status_disabled">Статус: ВЫКЛЮЧЕНО</string>
+    <string name="access_granted">Доступ разрешён</string>
+    <string name="access_denied">Доступ не разрешён</string>
+    <string name="test_success">Тест успешен!</string>
+    <string name="test_failed">Ошибка теста</string>
+    <string name="logs_cleared">Логи очищены</string>
+    <string name="settings_saved">Настройки сохранены</string>
+    <string name="select_apps_title">Выберите приложения</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+</resources>
